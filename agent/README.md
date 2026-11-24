@@ -51,5 +51,5 @@ env -u GOOGLE_API_KEY .venv/bin/python -m pytest agent/tests -q
 
 ## Where to go next
 
-- LangChain docs: https://docs.langchain.com/oss/python/langchain/overview
+- LangChain docs, agents: https://docs.langchain.com/oss/python/langchain/agents
 - LangGraph, the engine under `create_agent`: https://docs.langchain.com/oss/python/langgraph/overview
