@@ -6,7 +6,8 @@ import common
 from seed import seed
 from tools import TOOLS
 
-TASK = "Find a room for 12 people, free for 3 hours, any day this week."
+TASK = ("Find a room for 12 people, free for 3 hours, any day this week. "
+        "Check one day at a time.")
 ASK = {"messages": [{"role": "user", "content": TASK}]}
 
 
