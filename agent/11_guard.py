@@ -3,8 +3,8 @@ from langchain.agents import create_agent
 from langchain.agents.middleware import wrap_tool_call
 from langchain.messages import ToolMessage
 
+import common  # first: it puts roombook/src on the import path
 import api
-import common
 from payments import pay
 from seed import seed
 from tools import TOOLS
