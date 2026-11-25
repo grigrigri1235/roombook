@@ -1,4 +1,4 @@
-"""Slide 54: built-in middleware. The model never sees the email."""
+"""Slide 54: built-in middleware. The model never sees the email in your message."""
 from langchain.agents import create_agent
 from langchain.agents.middleware import (
     PIIMiddleware, SummarizationMiddleware)
