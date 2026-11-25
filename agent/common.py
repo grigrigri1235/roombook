@@ -36,7 +36,10 @@ def make_model(name=None):
     if ":" not in name:
         name = "google_genai:" + name
     # A stuck call is cut after 15 s and tried again, 3 tries in all.
-    return init_chat_model(name, timeout=15, max_retries=3)
+    extra = {}
+    if name.split(":", 1)[1].startswith("gemini-4"):
+        extra["thinking_level"] = "low"  # Gemini 4 thinks HIGH by default: slow
+    return init_chat_model(name, timeout=15, max_retries=3, **extra)
 
 
 def make_embeddings():

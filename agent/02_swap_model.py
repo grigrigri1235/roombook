@@ -6,7 +6,7 @@ import seed
 from tools import TOOLS
 
 MODEL_A = "gemini-3.5-flash-lite"
-MODEL_B = "gemini-3.8-flash"
+MODEL_B = "gemini-4-hydrogen"
 ASK = "Book me a room for 4 people tomorrow at 10"
 
 
