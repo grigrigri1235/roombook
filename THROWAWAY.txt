@@ -1,0 +1,1 @@
+throwaway: tests that merging a 'Closes #1' PR closes the issue
